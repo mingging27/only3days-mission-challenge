@@ -35,7 +35,7 @@
 
 > 이 레포에는 프론트엔드 코드가 있고, 백엔드는 팀 레포를 `backend/` **submodule**로 연결해 두었어요.
 > ```bash
-> git clone --recurse-submodules https://github.com/mingging27/only3days
+> git clone --recurse-submodules https://github.com/mingging27/only3days-mission-challenge
 > ```
 
 <br/>
