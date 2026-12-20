@@ -1,0 +1,3 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/N3W-CORNERTHON3/N3W_BE
